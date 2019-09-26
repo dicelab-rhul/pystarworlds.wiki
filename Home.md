@@ -1,7 +1,5 @@
 Welcome to the PyStarWorld wiki!
 
-PyStarWorld uses a combination of *content based* and *type based* **publish and subscribe patterns** to figure out which objects can perceive which events.
-
 ## Install
 
 If you wish to install PyStarWorld:
