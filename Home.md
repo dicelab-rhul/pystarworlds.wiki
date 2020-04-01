@@ -1,4 +1,4 @@
-Welcome to the PyStarWorld wiki!
+Pystarworlds is an agent platform... #TODO
 
 ## Install from PyPI
 
