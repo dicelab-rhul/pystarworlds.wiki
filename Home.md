@@ -1,5 +1,3 @@
-Pystarworlds is an agent platform... #TODO
-
 ## Install from PyPI
 
 1. ``` pip install pystarworlds ```
